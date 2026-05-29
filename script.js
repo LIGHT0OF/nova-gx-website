@@ -53,8 +53,11 @@ document.addEventListener('keydown', e => {
   }
 });
 
-/* ─── Slider ──────────────────────────────────────────────────────────── */
-const sliderTrack  = byId('slider-track');
+/* ─── Slider (тільки якщо slider-track є на сторінці) ────────────────── */
+const sliderTrack = byId('slider-track');
+if (sliderTrack) { initSlider(); }
+
+function initSlider() {
 const slideItems   = sliderTrack.querySelectorAll('.slide');
 const dotBtns      = byAll('.slider-dots button');
 const prevSlideBtn = byId('prev-btn');
@@ -131,8 +134,12 @@ sliderWrap.addEventListener('focusout',   startAutoplay);
 
 // Автогра вмикається лише якщо користувач не вимкнув анімації
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) startAutoplay();
+} // end initSlider
 
 /* ─── Smooth scroll для кнопки «Дослідити GX» ────────────────────────── */
-byId('explore-btn').addEventListener('click', () => {
-  byId('slides').scrollIntoView({ behavior: 'smooth' });
-});
+const exploreBtn = byId('explore-btn');
+if (exploreBtn) {
+  exploreBtn.addEventListener('click', () => {
+    byId('slides').scrollIntoView({ behavior: 'smooth' });
+  });
+}
