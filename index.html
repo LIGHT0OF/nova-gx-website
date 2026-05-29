@@ -12,26 +12,23 @@
 </head>
 <body>
 
-<!-- ─── Preloader: зникає після 1.8 с, запускає hero-reveal ─────────────── -->
+<!-- ─── Preloader ────────────────────────────────────────────────────────── -->
 <div id="preloader" aria-hidden="true" role="presentation">
   <p class="preloader-logo">NOVA</p>
   <div class="preloader-track"><div class="preloader-fill"></div></div>
 </div>
 
-<!-- ─── Scroll progress bar (тонка лінія вгорі, заповнюється при прокрутці) -->
 <div id="scroll-progress" aria-hidden="true"></div>
-
-<!-- ─── Spotlight: м'яке акцентне світло за курсором (effects.js) ───────── -->
 <div id="spotlight" aria-hidden="true"></div>
 
-<!-- ─── Notification bar: FOMO-смужка з таймером зворотного відліку ──────── -->
+<!-- ─── Notification bar ─────────────────────────────────────────────────── -->
 <div id="notif-bar" role="alert" aria-live="polite">
   <p class="notif-text">
     <span class="notif-fire" aria-hidden="true">🔥</span>
     Передзамовлення — знижка <strong>12%</strong> · Залишилось:
     <span id="notif-timer" class="notif-time">72:00:00</span>
   </p>
-  <a href="#cta" class="notif-link">Замовити →</a>
+  <a href="order.html" class="notif-link">Замовити →</a>
   <button id="notif-close" class="notif-close" aria-label="Закрити повідомлення">✕</button>
 </div>
 
@@ -39,17 +36,16 @@
 
 <header>
   <nav class="nav" aria-label="Основна навігація">
-    <!-- data-text використовується CSS-глітч ефектом (::before / ::after) -->
-    <a href="#" class="nav-logo" data-text="NOVA">NOVA</a>
+    <a href="index.html" class="nav-logo" data-text="NOVA">NOVA</a>
     <ul class="nav-links">
-      <li><a href="#features">Продуктивність</a></li>
-      <li><a href="#slides">Дизайн</a></li>
-      <li><a href="#slides">Технології</a></li>
-      <li><a href="#cta">Конфігуратор</a></li>
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
     </ul>
     <div class="nav-actions">
       <button class="btn-theme" id="theme-toggle" aria-label="Увімкнути світлу тему">☀</button>
-      <a class="nav-order" href="#cta">Замовити</a>
+      <a class="nav-order" href="order.html">Замовити</a>
       <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню">
         <span></span><span></span><span></span>
       </button>
@@ -57,11 +53,11 @@
   </nav>
   <nav id="mobile-menu" class="mobile-menu" aria-label="Мобільне меню" aria-hidden="true">
     <ul>
-      <li><a href="#features">Продуктивність</a></li>
-      <li><a href="#slides">Дизайн</a></li>
-      <li><a href="#slides">Технології</a></li>
-      <li><a href="#cta">Конфігуратор</a></li>
-      <li><a href="#cta">Замовити</a></li>
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
+      <li><a href="order.html">Замовити</a></li>
     </ul>
   </nav>
 </header>
@@ -69,7 +65,6 @@
 <main id="main">
 
   <!-- ─── Hero ──────────────────────────────────────────────────────────── -->
-  <!-- Canvas-частинки та паралакс додаються сюди через effects.js          -->
   <section class="hero" aria-label="Nova GX — головний екран">
     <div class="hero-text">
       <p class="eyebrow">Представляємо</p>
@@ -84,15 +79,12 @@
       <img
         src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=680&q=85"
         alt="Nova GX — відеокарта нового покоління, вид спереду"
-        width="680" height="510"
-        loading="eager"
+        width="680" height="510" loading="eager"
       >
     </div>
   </section>
 
   <!-- ─── Stats ─────────────────────────────────────────────────────────── -->
-  <!-- data-reveal + data-delay → stagger-анімація появи                    -->
-  <!-- data-count → JS-лічильник від 0 до значення                          -->
   <section class="stats" aria-label="Технічні характеристики">
     <div class="stat" data-reveal data-delay="0">
       <div class="stat-v"><span data-count="24">24</span><sup>ГБ</sup></div>
@@ -115,7 +107,7 @@
     </div>
   </section>
 
-  <!-- ─── Slider ────────────────────────────────────────────────────────── -->
+  <!-- ─── Slider (Дизайн / Переваги) ───────────────────────────────────── -->
   <section class="slider-section" id="slides" aria-label="Переваги Nova GX">
     <p class="eyebrow" data-reveal>Переваги</p>
     <h2 class="section-title" data-reveal data-delay="0.1">
@@ -161,7 +153,6 @@
 
         </div>
       </div>
-
       <div class="slider-controls">
         <ul class="slider-dots" aria-label="Слайди">
           <li><button aria-current="true"  aria-label="Слайд 1" data-idx="0"></button></li>
@@ -176,112 +167,7 @@
     </div>
   </section>
 
-  <!-- ─── Performance bars: порівняння з конкурентами ─────────────────────── -->
-  <!-- data-perf — % від максимуму, JS анімує width від 0 до значення          -->
-  <section class="perf" id="perf" aria-label="Порівняння продуктивності">
-    <div class="perf-inner">
-      <p class="eyebrow" data-reveal>Продуктивність</p>
-      <h2 class="section-title" data-reveal data-delay="0.1">
-        На <span class="accent">голову вище</span> конкурентів
-      </h2>
-      <p class="perf-game" data-reveal data-delay="0.15">Cyberpunk 2077 · 4K Ultra · RTX Overdrive</p>
-
-      <div class="perf-bars" data-reveal data-delay="0.2">
-        <div class="perf-row perf-row--hero">
-          <span class="perf-name">Nova <strong>GX</strong></span>
-          <div class="perf-track"><div class="perf-fill" data-perf="100"></div></div>
-          <span class="perf-fps">182 fps</span>
-        </div>
-        <div class="perf-row">
-          <span class="perf-name">RTX 4090</span>
-          <div class="perf-track"><div class="perf-fill" data-perf="76"></div></div>
-          <span class="perf-fps">138 fps</span>
-        </div>
-        <div class="perf-row">
-          <span class="perf-name">RX 7900 XTX</span>
-          <div class="perf-track"><div class="perf-fill" data-perf="61"></div></div>
-          <span class="perf-fps">111 fps</span>
-        </div>
-        <div class="perf-row">
-          <span class="perf-name">RTX 4080 Super</span>
-          <div class="perf-track"><div class="perf-fill" data-perf="51"></div></div>
-          <span class="perf-fps">93 fps</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Features ──────────────────────────────────────────────────────── -->
-  <!-- Stagger-затримка через data-delay: 0 / 0.12 / 0.24                   -->
-  <section class="features" id="features" aria-label="Ключові особливості">
-    <h2 class="sr-only">Ключові особливості</h2>
-    <article class="feature-card" data-reveal data-delay="0">
-      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-        <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
-      </svg>
-      <h3 class="feature-name">Блискавична реакція</h3>
-      <p class="feature-desc">Час відгуку 0.03 мс. Жоден ворог не встигне моргнути.</p>
-    </article>
-    <article class="feature-card" data-reveal data-delay="0.12">
-      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-        <circle cx="12" cy="12" r="9"/><path d="M12 3v9l4.5 4.5"/>
-      </svg>
-      <h3 class="feature-name">Ефективне охолодження</h3>
-      <p class="feature-desc">Три вентилятори з алгоритмом Zero RPM підтримують ідеальний теплообмін.</p>
-    </article>
-    <article class="feature-card" data-reveal data-delay="0.24">
-      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-        <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
-      </svg>
-      <h3 class="feature-name">До 4 моніторів</h3>
-      <p class="feature-desc">DisplayPort 2.1 і HDMI 2.1 дають вихід 8K60 або 4K360.</p>
-    </article>
-  </section>
-
-  <!-- ─── Testimonials: відгуки реальних геймерів ──────────────────────────── -->
-  <section class="testimonials" aria-label="Відгуки покупців">
-    <p class="eyebrow" data-reveal>Відгуки</p>
-    <h2 class="section-title" data-reveal data-delay="0.1">
-      Говорять <span class="accent">реальні геймери</span>
-    </h2>
-    <div class="reviews">
-      <article class="review-card" data-reveal data-delay="0">
-        <div class="review-stars" aria-label="5 зірок">★★★★★</div>
-        <p class="review-text">«Перший раз у житті граю в 4K@144 fps без єдиної просадки. Nova GX зробила неможливе можливим — RTX 4090 навіть поруч не стояв.»</p>
-        <div class="review-author">
-          <div class="review-avatar" aria-hidden="true">АМ</div>
-          <div>
-            <p class="review-name">Андрій Мельник</p>
-            <p class="review-role">Стример · 280K підписників</p>
-          </div>
-        </div>
-      </article>
-      <article class="review-card" data-reveal data-delay="0.12">
-        <div class="review-stars" aria-label="5 зірок">★★★★★</div>
-        <p class="review-text">«Рендерю 8K сцени в Blender і не помираю від очікування. Карта холодна, тиха і страшенно швидка. Купляв би двічі.»</p>
-        <div class="review-author">
-          <div class="review-avatar" aria-hidden="true">ОК</div>
-          <div>
-            <p class="review-name">Олена Коваль</p>
-            <p class="review-role">3D-художниця · Freelance</p>
-          </div>
-        </div>
-      </article>
-      <article class="review-card" data-reveal data-delay="0.24">
-        <div class="review-stars" aria-label="5 зірок">★★★★★</div>
-        <p class="review-text">«Запускаю 5 моніторів, стрімлю в 4K і одночасно рендерю відео. Nova GX навіть не потіє. Це не відеокарта — це монстр.»</p>
-        <div class="review-author">
-          <div class="review-avatar" aria-hidden="true">ДП</div>
-          <div>
-            <p class="review-name">Дмитро Петренко</p>
-            <p class="review-role">Кіберспортсмен · ESL Pro League</p>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ─── Band (рядок-слоган) ───────────────────────────────────────────── -->
+  <!-- ─── Band ──────────────────────────────────────────────────────────── -->
   <div class="band" aria-hidden="true">
     <span>Інженерна одержимість</span><span class="dot">·</span>
     <span>Чиста продуктивність</span><span class="dot">·</span>
@@ -289,18 +175,26 @@
     <span>GDDR7 · 16 384 ядра</span>
   </div>
 
-  <!-- ─── CTA ───────────────────────────────────────────────────────────── -->
-  <!-- Кнопки «Замовити» → toast через effects.js                           -->
-  <section class="cta" id="cta" aria-label="Замовити Nova GX">
-    <p class="eyebrow" data-reveal>Готові?</p>
-    <h2 class="cta-title" data-reveal data-delay="0.1">
-      Зробіть крок у<br><span class="accent">нове покоління</span>
-    </h2>
-    <p class="cta-sub" data-reveal data-delay="0.2">Обмежена кількість у першій хвилі поставок.</p>
-    <div class="cta-btns" data-reveal data-delay="0.3">
-      <button class="btn-s">Замовити зараз</button>
-      <button class="btn-g">Завантажити специфікацію</button>
-    </div>
+  <!-- ─── Quick links ───────────────────────────────────────────────────── -->
+  <section class="features" aria-label="Розділи сайту">
+    <article class="feature-card" data-reveal data-delay="0">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+      <h3 class="feature-name">Продуктивність</h3>
+      <p class="feature-desc">Порівняння з конкурентами, тести FPS та думки реальних геймерів.</p>
+      <a href="features.html" class="btn-s" style="margin-top:1rem;display:inline-block">Детальніше →</a>
+    </article>
+    <article class="feature-card" data-reveal data-delay="0.12">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l4.5 4.5"/></svg>
+      <h3 class="feature-name">Технології</h3>
+      <p class="feature-desc">Nova-архітектура, повні специфікації та підключення.</p>
+      <a href="tech.html" class="btn-s" style="margin-top:1rem;display:inline-block">Детальніше →</a>
+    </article>
+    <article class="feature-card" data-reveal data-delay="0.24">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <h3 class="feature-name">Конфігуратор</h3>
+      <p class="feature-desc">Оберіть свою версію Nova GX та оформіть передзамовлення.</p>
+      <a href="order.html" class="btn-s" style="margin-top:1rem;display:inline-block">Замовити →</a>
+    </article>
   </section>
 
 </main>
@@ -314,14 +208,13 @@
   </nav>
 </footer>
 
-<!-- ─── Video Modal: YouTube lightbox для кнопки «Дивитись фільм» ─────────── -->
+<!-- ─── Video Modal ───────────────────────────────────────────────────────── -->
 <div id="video-modal" class="modal" role="dialog" aria-modal="true"
      aria-label="Відеопрезентація Nova GX" hidden>
   <div class="modal-backdrop"></div>
   <div class="modal-box">
     <button class="modal-close" id="modal-close-btn" aria-label="Закрити відео">✕</button>
     <div class="modal-frame">
-      <!-- src встановлюється JS при відкритті, скидається при закритті -->
       <iframe id="modal-iframe" src=""
         title="Nova GX — відеопрезентація GPU можливостей"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -331,17 +224,12 @@
   </div>
 </div>
 
-<!-- ─── Floating CTA: фіксована кнопка, з'являється після hero ───────────── -->
 <div id="floating-cta" aria-hidden="true">
   <button class="btn-s">Замовити зараз →</button>
 </div>
-
-<!-- ─── Toast container: спливаючі повідомлення (aria-live для screen reader) -->
 <div id="toast-container" aria-live="polite" role="status"></div>
 
-<!-- script.js: тема, слайдер, мобільне меню, smooth-scroll -->
 <script src="script.js"></script>
-<!-- effects.js: preloader, cursor, parallax, particles, ripple, toasts, glitch -->
 <script src="effects.js"></script>
 </body>
 </html>
