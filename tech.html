@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Технології — Nova GX</title>
+  <meta name="description" content="Nova GX: архітектура Nova, 16 384 шейдерних ядра, GDDR7 1.2 ТБ/с, DisplayPort 2.1. Повні технічні характеристики.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="scroll-progress" aria-hidden="true"></div>
+<div id="spotlight" aria-hidden="true"></div>
+
+<div id="notif-bar" role="alert" aria-live="polite">
+  <p class="notif-text">
+    <span class="notif-fire" aria-hidden="true">🔥</span>
+    Передзамовлення — знижка <strong>12%</strong> · Залишилось:
+    <span id="notif-timer" class="notif-time">72:00:00</span>
+  </p>
+  <a href="order.html" class="notif-link">Замовити →</a>
+  <button id="notif-close" class="notif-close" aria-label="Закрити повідомлення">✕</button>
+</div>
+
+<a class="skip" href="#main">Перейти до контенту</a>
+
+<header>
+  <nav class="nav" aria-label="Основна навігація">
+    <a href="index.html" class="nav-logo" data-text="NOVA">NOVA</a>
+    <ul class="nav-links">
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-theme" id="theme-toggle" aria-label="Увімкнути світлу тему">☀</button>
+      <a class="nav-order" href="order.html">Замовити</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Мобільне меню" aria-hidden="true">
+    <ul>
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
+      <li><a href="order.html">Замовити</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ─── Page Hero ────────────────────────────────────────────────────── -->
+  <section class="page-hero" aria-label="Технології Nova GX">
+    <p class="eyebrow" data-reveal>Під капотом</p>
+    <h1 class="page-hero-title" data-reveal data-delay="0.05">
+      Nova <span class="accent">Architecture</span>
+    </h1>
+    <p class="page-hero-sub" data-reveal data-delay="0.12">
+      Власна мікроархітектура Nova, розроблена з нуля для максимальної
+      паралельності, ефективності та роботи з ШІ-навантаженнями.
+    </p>
+  </section>
+
+  <!-- ─── Architecture blocks ──────────────────────────────────────────── -->
+  <section class="arch" aria-label="Архітектурні блоки">
+    <p class="eyebrow" data-reveal>Архітектура</p>
+    <h2 class="section-title" data-reveal data-delay="0.1">
+      Кремній, що <span class="accent">думає швидше</span>
+    </h2>
+    <div class="arch-blocks" data-reveal data-delay="0.2">
+      <div class="arch-block">
+        <div class="arch-block-num">16 384</div>
+        <div class="arch-block-label">Shader Cores</div>
+      </div>
+      <div class="arch-block">
+        <div class="arch-block-num">512</div>
+        <div class="arch-block-label">RT Cores Gen 4</div>
+      </div>
+      <div class="arch-block">
+        <div class="arch-block-num">1 024</div>
+        <div class="arch-block-label">Tensor Cores</div>
+      </div>
+      <div class="arch-block">
+        <div class="arch-block-num">2.8 нм</div>
+        <div class="arch-block-label">Техпроцес</div>
+      </div>
+    </div>
+    <p class="perf-game" data-reveal data-delay="0.25" style="max-width:640px;margin-top:2rem">
+      RT Cores 4-го покоління прискорюють трасування променів на рівні апаратного забезпечення.
+      Tensor Cores обробляють DLSS 5 та ШІ-денойзинг без навантаження на shader-пайплайн.
+    </p>
+  </section>
+
+  <!-- ─── Full Specs ────────────────────────────────────────────────────── -->
+  <section class="specs" id="specs" aria-label="Повні технічні характеристики">
+    <p class="eyebrow" data-reveal>Специфікація</p>
+    <h2 class="section-title" data-reveal data-delay="0.1">
+      Повні <span class="accent">технічні характеристики</span>
+    </h2>
+    <div class="specs-grid" data-reveal data-delay="0.2">
+
+      <div class="spec-group">
+        <h3 class="spec-group-title">GPU</h3>
+        <div class="spec-row">
+          <span class="spec-label">Архітектура</span>
+          <span class="spec-value">Nova Gen 1</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Техпроцес</span>
+          <span class="spec-value">TSMC 2.8 нм</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Транзисторів</span>
+          <span class="spec-value">92.3 млрд</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Shader Cores</span>
+          <span class="spec-value">16 384</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">RT Cores</span>
+          <span class="spec-value">512 (Gen 4)</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Tensor Cores</span>
+          <span class="spec-value">1 024 (Gen 5)</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Base / Boost</span>
+          <span class="spec-value">2 235 / 3 200 МГц</span>
+        </div>
+      </div>
+
+      <div class="spec-group">
+        <h3 class="spec-group-title">Пам'ять</h3>
+        <div class="spec-row">
+          <span class="spec-label">Обсяг</span>
+          <span class="spec-value">24 ГБ GDDR7</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Шина</span>
+          <span class="spec-value">384-bit</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Пропускна здатність</span>
+          <span class="spec-value">1 228 ГБ/с</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Ефективна частота</span>
+          <span class="spec-value">32 Гбіт/с / пін</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">L2-кеш</span>
+          <span class="spec-value">96 МБ</span>
+        </div>
+      </div>
+
+      <div class="spec-group">
+        <h3 class="spec-group-title">Підключення</h3>
+        <div class="spec-row">
+          <span class="spec-label">DisplayPort</span>
+          <span class="spec-value">3× DP 2.1 UHBR20</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">HDMI</span>
+          <span class="spec-value">1× HDMI 2.1a</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Макс. роздільність</span>
+          <span class="spec-value">7 680 × 4 320</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Макс. частота</span>
+          <span class="spec-value">360 Гц @ 4K</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Кількість дисплеїв</span>
+          <span class="spec-value">до 4</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Інтерфейс PCIe</span>
+          <span class="spec-value">PCIe 5.0 ×16</span>
+        </div>
+      </div>
+
+      <div class="spec-group">
+        <h3 class="spec-group-title">Живлення та корпус</h3>
+        <div class="spec-row">
+          <span class="spec-label">TDP</span>
+          <span class="spec-value">320 Вт</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Макс. живлення</span>
+          <span class="spec-value">400 Вт</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Роз'єм живлення</span>
+          <span class="spec-value">1× 16-pin ATX 3.0</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Рекомендований БЖ</span>
+          <span class="spec-value">850 Вт+</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Слоти</span>
+          <span class="spec-value">2.5-slot</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Довжина</span>
+          <span class="spec-value">336 мм</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── Software section ─────────────────────────────────────────────── -->
+  <section class="features" aria-label="Програмне забезпечення">
+    <article class="feature-card" data-reveal data-delay="0">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+      </svg>
+      <h3 class="feature-name">Nova DLSS 5</h3>
+      <p class="feature-desc">ШІ-апскейлінг четвертого рівня. Рендеримо у 1080p — виводимо 4K з якістю нативного зображення.</p>
+    </article>
+    <article class="feature-card" data-reveal data-delay="0.12">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/>
+      </svg>
+      <h3 class="feature-name">Nova Frame Gen</h3>
+      <p class="feature-desc">Генерація проміжних кадрів між рендерованими — ефективний FPS подвоюється без навантаження на CPU.</p>
+    </article>
+    <article class="feature-card" data-reveal data-delay="0.24">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+      </svg>
+      <h3 class="feature-name">Nova Ray Reconstruction</h3>
+      <p class="feature-desc">Тензорні ядра замінюють деякі пайплайни трасування — вища якість зображення при меншому часі рендерингу.</p>
+    </article>
+  </section>
+
+  <!-- ─── CTA strip ─────────────────────────────────────────────────────── -->
+  <section class="cta" id="cta" aria-label="Замовити Nova GX">
+    <p class="eyebrow" data-reveal>Переконані?</p>
+    <h2 class="cta-title" data-reveal data-delay="0.1">
+      Технології на <span class="accent">вашій стороні</span>
+    </h2>
+    <div class="cta-btns" data-reveal data-delay="0.2">
+      <a href="order.html" class="btn-s">Перейти до конфігуратора</a>
+      <a href="features.html" class="btn-g">Тести FPS</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Nova Technologies UA</span>
+  <nav aria-label="Посилання футера">
+    <a href="#">Конфіденційність</a>
+    <a href="#">Умови</a>
+    <a href="#">Підтримка</a>
+  </nav>
+</footer>
+
+<div id="floating-cta" aria-hidden="true">
+  <button class="btn-s" onclick="location.href='order.html'">Замовити зараз →</button>
+</div>
+<div id="toast-container" aria-live="polite" role="status"></div>
+
+<script src="script.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>

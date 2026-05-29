@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продуктивність — Nova GX</title>
+  <meta name="description" content="Nova GX б'є всіх конкурентів: 182 fps у Cyberpunk 2077 4K Ultra RTX Overdrive. Порівняння, переваги, відгуки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="scroll-progress" aria-hidden="true"></div>
+<div id="spotlight" aria-hidden="true"></div>
+
+<div id="notif-bar" role="alert" aria-live="polite">
+  <p class="notif-text">
+    <span class="notif-fire" aria-hidden="true">🔥</span>
+    Передзамовлення — знижка <strong>12%</strong> · Залишилось:
+    <span id="notif-timer" class="notif-time">72:00:00</span>
+  </p>
+  <a href="order.html" class="notif-link">Замовити →</a>
+  <button id="notif-close" class="notif-close" aria-label="Закрити повідомлення">✕</button>
+</div>
+
+<a class="skip" href="#main">Перейти до контенту</a>
+
+<header>
+  <nav class="nav" aria-label="Основна навігація">
+    <a href="index.html" class="nav-logo" data-text="NOVA">NOVA</a>
+    <ul class="nav-links">
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-theme" id="theme-toggle" aria-label="Увімкнути світлу тему">☀</button>
+      <a class="nav-order" href="order.html">Замовити</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Мобільне меню" aria-hidden="true">
+    <ul>
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
+      <li><a href="order.html">Замовити</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ─── Page Hero ────────────────────────────────────────────────────── -->
+  <section class="page-hero" aria-label="Продуктивність Nova GX">
+    <p class="eyebrow" data-reveal>Продуктивність</p>
+    <h1 class="page-hero-title" data-reveal data-delay="0.05">
+      На <span class="accent">голову вище</span><br>конкурентів
+    </h1>
+    <p class="page-hero-sub" data-reveal data-delay="0.12">
+      Реальні тести в найвибагливіших сценах. Nova GX встановлює нові стандарти
+      для всіх GPU на ринку — незалежно від ціни.
+    </p>
+  </section>
+
+  <!-- ─── Performance Bars ─────────────────────────────────────────────── -->
+  <section class="perf" id="perf" aria-label="Порівняння продуктивності">
+    <div class="perf-inner">
+      <p class="eyebrow" data-reveal>Тест FPS</p>
+      <h2 class="section-title" data-reveal data-delay="0.1">
+        Cyberpunk 2077 · <span class="accent">4K Ultra · RTX Overdrive</span>
+      </h2>
+      <p class="perf-game" data-reveal data-delay="0.15">Середнє значення за 10 хвилин ігрового процесу · RAM 32 ГБ DDR5</p>
+
+      <div class="perf-bars" data-reveal data-delay="0.2">
+        <div class="perf-row perf-row--hero">
+          <span class="perf-name">Nova <strong>GX</strong></span>
+          <div class="perf-track"><div class="perf-fill" data-perf="100"></div></div>
+          <span class="perf-fps">182 fps</span>
+        </div>
+        <div class="perf-row">
+          <span class="perf-name">RTX 4090</span>
+          <div class="perf-track"><div class="perf-fill" data-perf="76"></div></div>
+          <span class="perf-fps">138 fps</span>
+        </div>
+        <div class="perf-row">
+          <span class="perf-name">RX 7900 XTX</span>
+          <div class="perf-track"><div class="perf-fill" data-perf="61"></div></div>
+          <span class="perf-fps">111 fps</span>
+        </div>
+        <div class="perf-row">
+          <span class="perf-name">RTX 4080 Super</span>
+          <div class="perf-track"><div class="perf-fill" data-perf="51"></div></div>
+          <span class="perf-fps">93 fps</span>
+        </div>
+        <div class="perf-row">
+          <span class="perf-name">RX 7800 XT</span>
+          <div class="perf-track"><div class="perf-fill" data-perf="37"></div></div>
+          <span class="perf-fps">67 fps</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Feature Cards ────────────────────────────────────────────────── -->
+  <section class="features" id="features" aria-label="Ключові особливості">
+    <article class="feature-card" data-reveal data-delay="0">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+      </svg>
+      <h3 class="feature-name">Блискавична реакція</h3>
+      <p class="feature-desc">Час відгуку 0.03 мс. Жоден ворог не встигне моргнути.</p>
+    </article>
+    <article class="feature-card" data-reveal data-delay="0.12">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/><path d="M12 3v9l4.5 4.5"/>
+      </svg>
+      <h3 class="feature-name">Ефективне охолодження</h3>
+      <p class="feature-desc">Три вентилятори з алгоритмом Zero RPM підтримують ідеальний теплообмін.</p>
+    </article>
+    <article class="feature-card" data-reveal data-delay="0.24">
+      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+      </svg>
+      <h3 class="feature-name">До 4 моніторів</h3>
+      <p class="feature-desc">DisplayPort 2.1 і HDMI 2.1 дають вихід 8K60 або 4K360.</p>
+    </article>
+  </section>
+
+  <!-- ─── Testimonials ─────────────────────────────────────────────────── -->
+  <section class="testimonials" aria-label="Відгуки покупців">
+    <p class="eyebrow" data-reveal>Відгуки</p>
+    <h2 class="section-title" data-reveal data-delay="0.1">
+      Говорять <span class="accent">реальні геймери</span>
+    </h2>
+    <div class="reviews">
+      <article class="review-card" data-reveal data-delay="0">
+        <div class="review-stars" aria-label="5 зірок">★★★★★</div>
+        <p class="review-text">«Перший раз у житті граю в 4K@144 fps без єдиної просадки. Nova GX зробила неможливе можливим — RTX 4090 навіть поруч не стояв.»</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">АМ</div>
+          <div>
+            <p class="review-name">Андрій Мельник</p>
+            <p class="review-role">Стример · 280K підписників</p>
+          </div>
+        </div>
+      </article>
+      <article class="review-card" data-reveal data-delay="0.12">
+        <div class="review-stars" aria-label="5 зірок">★★★★★</div>
+        <p class="review-text">«Рендерю 8K сцени в Blender і не помираю від очікування. Карта холодна, тиха і страшенно швидка. Купляв би двічі.»</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">ОК</div>
+          <div>
+            <p class="review-name">Олена Коваль</p>
+            <p class="review-role">3D-художниця · Freelance</p>
+          </div>
+        </div>
+      </article>
+      <article class="review-card" data-reveal data-delay="0.24">
+        <div class="review-stars" aria-label="5 зірок">★★★★★</div>
+        <p class="review-text">«Запускаю 5 моніторів, стрімлю в 4K і одночасно рендерю відео. Nova GX навіть не потіє. Це не відеокарта — це монстр.»</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">ДП</div>
+          <div>
+            <p class="review-name">Дмитро Петренко</p>
+            <p class="review-role">Кіберспортсмен · ESL Pro League</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ─── CTA strip ─────────────────────────────────────────────────────── -->
+  <section class="cta" id="cta" aria-label="Замовити Nova GX">
+    <p class="eyebrow" data-reveal>Готові?</p>
+    <h2 class="cta-title" data-reveal data-delay="0.1">
+      Зробіть крок у<br><span class="accent">нове покоління</span>
+    </h2>
+    <p class="cta-sub" data-reveal data-delay="0.2">Обмежена кількість у першій хвилі поставок.</p>
+    <div class="cta-btns" data-reveal data-delay="0.3">
+      <a href="order.html" class="btn-s">Замовити зараз</a>
+      <a href="tech.html" class="btn-g">Технічні характеристики</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Nova Technologies UA</span>
+  <nav aria-label="Посилання футера">
+    <a href="#">Конфіденційність</a>
+    <a href="#">Умови</a>
+    <a href="#">Підтримка</a>
+  </nav>
+</footer>
+
+<div id="floating-cta" aria-hidden="true">
+  <button class="btn-s" onclick="location.href='order.html'">Замовити зараз →</button>
+</div>
+<div id="toast-container" aria-live="polite" role="status"></div>
+
+<script src="script.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>

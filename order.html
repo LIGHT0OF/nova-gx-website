@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конфігуратор — Nova GX</title>
+  <meta name="description" content="Оберіть свою Nova GX: 24 ГБ GDDR7 або 16 ГБ Pro-версія. Передзамовлення зі знижкою 12%.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="scroll-progress" aria-hidden="true"></div>
+<div id="spotlight" aria-hidden="true"></div>
+
+<div id="notif-bar" role="alert" aria-live="polite">
+  <p class="notif-text">
+    <span class="notif-fire" aria-hidden="true">🔥</span>
+    Передзамовлення — знижка <strong>12%</strong> · Залишилось:
+    <span id="notif-timer" class="notif-time">72:00:00</span>
+  </p>
+  <a href="#config" class="notif-link">Замовити →</a>
+  <button id="notif-close" class="notif-close" aria-label="Закрити повідомлення">✕</button>
+</div>
+
+<a class="skip" href="#main">Перейти до контенту</a>
+
+<header>
+  <nav class="nav" aria-label="Основна навігація">
+    <a href="index.html" class="nav-logo" data-text="NOVA">NOVA</a>
+    <ul class="nav-links">
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-theme" id="theme-toggle" aria-label="Увімкнути світлу тему">☀</button>
+      <a class="nav-order" href="#config">Замовити</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Мобільне меню" aria-hidden="true">
+    <ul>
+      <li><a href="features.html">Продуктивність</a></li>
+      <li><a href="index.html">Дизайн</a></li>
+      <li><a href="tech.html">Технології</a></li>
+      <li><a href="order.html">Конфігуратор</a></li>
+      <li><a href="#config">Замовити</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ─── Page Hero ────────────────────────────────────────────────────── -->
+  <section class="page-hero" aria-label="Конфігуратор Nova GX">
+    <p class="eyebrow" data-reveal>Конфігуратор</p>
+    <h1 class="page-hero-title" data-reveal data-delay="0.05">
+      Оберіть свою <span class="accent">Nova GX</span>
+    </h1>
+    <p class="page-hero-sub" data-reveal data-delay="0.12">
+      Дві версії для будь-яких завдань: від кіберспорту до професійного 3D-рендерингу.
+      Передзамовлення зі знижкою <strong>12%</strong> до кінця акції.
+    </p>
+  </section>
+
+  <!-- ─── Config Cards ──────────────────────────────────────────────────── -->
+  <section class="config" id="config" aria-label="Версії Nova GX">
+    <p class="eyebrow" data-reveal>Версії</p>
+    <h2 class="section-title" data-reveal data-delay="0.1">
+      Знайдіть <span class="accent">свій рівень</span>
+    </h2>
+    <div class="config-grid" data-reveal data-delay="0.2">
+
+      <!-- GX Pro 16 -->
+      <div class="config-card">
+        <p class="config-name">Серія</p>
+        <h3 class="config-title">Nova GX <span class="accent">Pro</span></h3>
+        <p class="config-price"><sup>$</sup>799</p>
+        <ul class="config-features">
+          <li>16 ГБ GDDR7 пам'яті</li>
+          <li>14 336 Shader Cores</li>
+          <li>3 000 МГц Boost</li>
+          <li>256-bit шина пам'яті</li>
+          <li>280 Вт TDP</li>
+          <li>3× DP 2.1 + 1× HDMI 2.1</li>
+          <li>2-slot форм-фактор</li>
+        </ul>
+        <button class="btn-g" style="width:100%">Передзамовити Pro</button>
+      </div>
+
+      <!-- GX 24 (featured) -->
+      <div class="config-card config-card--featured">
+        <span class="config-badge">Рекомендовано</span>
+        <p class="config-name">Флагман</p>
+        <h3 class="config-title">Nova <span class="accent">GX</span></h3>
+        <p class="config-price"><sup>$</sup>1 099</p>
+        <ul class="config-features">
+          <li>24 ГБ GDDR7 пам'яті</li>
+          <li>16 384 Shader Cores</li>
+          <li>3 200 МГц Boost</li>
+          <li>384-bit шина пам'яті</li>
+          <li>320 Вт TDP</li>
+          <li>3× DP 2.1 + 1× HDMI 2.1</li>
+          <li>2.5-slot, трійне охолодження</li>
+        </ul>
+        <button class="btn-s" style="width:100%">Передзамовити GX</button>
+      </div>
+
+      <!-- GX Creator -->
+      <div class="config-card">
+        <p class="config-name">Для профі</p>
+        <h3 class="config-title">Nova GX <span class="accent">Creator</span></h3>
+        <p class="config-price"><sup>$</sup>1 399</p>
+        <ul class="config-features">
+          <li>48 ГБ GDDR7 пам'яті</li>
+          <li>16 384 Shader Cores</li>
+          <li>3 200 МГц Boost</li>
+          <li>384-bit шина пам'яті</li>
+          <li>350 Вт TDP</li>
+          <li>3× DP 2.1 + 1× HDMI 2.1</li>
+          <li>Сертифікат Blender / DaVinci</li>
+        </ul>
+        <button class="btn-g" style="width:100%">Передзамовити Creator</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── Order Form ────────────────────────────────────────────────────── -->
+  <section class="order-form-section" aria-label="Форма передзамовлення">
+    <p class="eyebrow" data-reveal>Форма</p>
+    <h2 class="section-title" data-reveal data-delay="0.1">
+      Залиште <span class="accent">контакти</span>
+    </h2>
+    <p class="perf-game" data-reveal data-delay="0.15">
+      Менеджер зв'яжеться з вами протягом 24 годин і підтвердить передзамовлення.
+    </p>
+    <form class="order-form" data-reveal data-delay="0.2" id="order-form" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="f-name">Ім'я</label>
+          <input type="text" id="f-name" placeholder="Олег" autocomplete="given-name" required>
+        </div>
+        <div class="form-field">
+          <label for="f-surname">Прізвище</label>
+          <input type="text" id="f-surname" placeholder="Коваль" autocomplete="family-name">
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="f-email">Email</label>
+        <input type="email" id="f-email" placeholder="you@example.com" autocomplete="email" required>
+      </div>
+      <div class="form-field">
+        <label for="f-phone">Телефон</label>
+        <input type="tel" id="f-phone" placeholder="+380 XX XXX XX XX" autocomplete="tel">
+      </div>
+      <div class="form-field">
+        <label for="f-model">Версія</label>
+        <select id="f-model">
+          <option value="gx">Nova GX — 24 ГБ ($1 099)</option>
+          <option value="pro">Nova GX Pro — 16 ГБ ($799)</option>
+          <option value="creator">Nova GX Creator — 48 ГБ ($1 399)</option>
+        </select>
+      </div>
+      <div class="form-submit">
+        <button type="submit" class="btn-s" style="width:100%">Відправити передзамовлення →</button>
+      </div>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Nova Technologies UA</span>
+  <nav aria-label="Посилання футера">
+    <a href="#">Конфіденційність</a>
+    <a href="#">Умови</a>
+    <a href="#">Підтримка</a>
+  </nav>
+</footer>
+
+<div id="toast-container" aria-live="polite" role="status"></div>
+
+<script src="script.js"></script>
+<script src="effects.js"></script>
+<script>
+  /* Обробка форми передзамовлення */
+  document.getElementById('order-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const name  = document.getElementById('f-name').value.trim();
+    const email = document.getElementById('f-email').value.trim();
+    if (!name || !email) {
+      showToast('Будь ласка, заповніть обов\'язкові поля.', 'warn');
+      return;
+    }
+    showToast(`Дякуємо, ${name}! Менеджер напише на ${email} найближчим часом.`, 'success');
+    e.target.reset();
+  });
+</script>
+</body>
+</html>
