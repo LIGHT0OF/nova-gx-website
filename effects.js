@@ -601,9 +601,26 @@ function init3DTilt() {
 
 
 /* ═══════════════════════════════════════════════════════════════════════
+   17. ACTIVE NAV — підсвічує поточну сторінку в меню
+   Читає filename з location.pathname і ставить aria-current="page"
+   на відповідне посилання (і в desktop, і в mobile menu).
+   ═══════════════════════════════════════════════════════════════════════ */
+function initActiveNav() {
+  const page = location.pathname.split('/').pop() || 'index.html';
+  $$('.nav-links a, #mobile-menu a').forEach(link => {
+    const href = link.getAttribute('href').split('#')[0]; // ігноруємо якорі
+    if (href === page || (page === '' && href === 'index.html')) {
+      link.setAttribute('aria-current', 'page');
+    }
+  });
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════
    ЗАПУСК УСІХ МОДУЛІВ
    ═══════════════════════════════════════════════════════════════════════ */
 (function boot() {
+  initActiveNav();    // активне посилання в nav
   initPreloader();
   initScrollProgress();
   initCountdown();    // notification bar з таймером 72 год
