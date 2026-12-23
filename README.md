@@ -1,5 +1,7 @@
 # 🎮 Nova GX — Promo Website
 
+🔗 **[Live demo](https://light0of.github.io/nova-gx-website/)**
+
 A multi-page promotional website for a fictional graphics card, built with HTML, CSS and JavaScript. The interface is in Ukrainian.
 
 I created it during an online practicum at Softjourn (2026), using AI assistance.
